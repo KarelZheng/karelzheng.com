@@ -13,7 +13,7 @@
 - Outside work: endurance athlete (ultra trails, marathons, half Ironmans), mostly running and cycling
 - Contact: karel.zheng@kaya.vc
 
-## Companies he is a board member, advisor, lead investor or cheerleader for
+## Companies he is a board member or observer, advisor, lead investor or cheerleader for
 
 - Better Stack (https://betterstack.com/): AI-driven observability and incident response platform
 - E2B (https://e2b.dev/): cloud infrastructure for AI agents
