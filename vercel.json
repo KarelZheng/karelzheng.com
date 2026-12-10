@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.karelzheng.com" }],
+      "destination": "https://karelzheng.com/:path*",
+      "permanent": true
+    },
+    { "source": "/index-v5-nebula.html", "destination": "/", "permanent": true }
+  ]
+}

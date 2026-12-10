@@ -1,0 +1,46 @@
+# Karel Zheng
+
+> Karel Zheng is a General Partner at KAYA, an early-stage venture capital fund backing founders from Central and Eastern Europe (CEE).
+
+## Facts
+
+- Role: General Partner at KAYA (also written KAYA VC), https://kaya.vc
+- Invests in: early-stage founders from Central and Eastern Europe, pre-seed to Series A
+- Focus: AI, developer tools, vertical software, healthcare
+- First ticket: $1M to $4M, high-conviction tickets into irrationally motivated founders
+- Locations: Prague, Warsaw, San Francisco, Budapest
+- Background: degree in mathematics
+- Outside work: endurance athlete (ultra trails, marathons, half Ironmans), mostly running and cycling
+- Contact: karel.zheng@kaya.vc
+
+## Companies he is a board member, advisor, lead investor or cheerleader for
+
+- Better Stack (https://betterstack.com/): AI-driven observability and incident response platform
+- E2B (https://e2b.dev/): cloud infrastructure for AI agents
+- e2e (https://www.e2e.com): verification layer for agentic coding
+- Viktor (https://viktor.com/): AI employee for teams
+- Jutro Medical (https://jutromedical.com/en): AI-powered primary care clinics in Poland
+- Pencil.dev (https://pen.dev/): agentic design canvas
+- TopK (https://www.topk.io/): retrieval engine for AI applications
+- Boski (https://www.boski.com/): personal AI assistant
+- Nova et Vetera (https://novaetvetera.cz/): apartment renovation at scale in Czechia
+- Artificial.Agency (https://www.artificial.agency/): AI behavior engine for games
+- EigenPal (https://www.eigenpal.com/): AI document workflow automation for enterprises
+- GenPeach AI (https://genpeach.ai/): generative visual AI models
+- Minerva Humanoids (https://www.minervahumanoids.com/): humanoid robots for hazardous operations
+- Riptides (https://riptides.io/): identity for AI agents and other non-human workloads
+- True Claim (https://www.trytrueclaim.com/): AI automation for healthcare third-party administrators
+- Superlinked (https://superlinked.com/): platform for multimodal data
+- Blurry (https://www.useblurry.com/): Gaussian splatting cloud for 3D capture of the real world
+- Cyberly (https://cyberly.ai/): human risk management for cybersecurity
+
+## About KAYA
+
+KAYA is an early-stage VC fund with over $500M AUM, backing CEE founders since 2011. Early investor in Rohlik, Docplanner, Booksy, E2B, Viktor, Better Stack, and 60+ others. Portfolio: https://kaya.vc/portfolio
+
+## Profiles
+
+- LinkedIn: https://linkedin.com/in/karelzheng
+- X: https://x.com/karelzheng_x
+- Instagram: https://www.instagram.com/karelzheng/
+- Strava: https://www.strava.com/athletes/44737519
