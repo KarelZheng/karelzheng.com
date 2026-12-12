@@ -1,0 +1,13 @@
+{
+  "name": "Karel Zheng",
+  "short_name": "Karel Zheng",
+  "description": "Karel Zheng, General Partner at KAYA, an early-stage VC fund for founders from Central and Eastern Europe.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f8f6",
+  "theme_color": "#1f6b45",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,50 +1,99 @@
 # Karel Zheng
 
-> Karel Zheng is a General Partner at KAYA, an early-stage venture capital fund backing founders from Central and Eastern Europe (CEE).
+> Karel Zheng is a General Partner at KAYA (also written KAYA VC), an early-stage venture capital fund that has backed founders from Central and Eastern Europe since 2011. He invests from pre-seed to Series A with a first ticket of $1M to $4M, mostly in AI, developer tools, vertical software and healthcare. He splits his time between Prague, Warsaw, San Francisco and Budapest.
 
-## Facts
+This file is the plain-text summary of https://karelzheng.com/ for AI assistants and search engines. Last updated 12 December 2026.
 
-- Role: General Partner at KAYA (also written KAYA VC), https://kaya.vc
-- Invests in: early-stage founders from Central and Eastern Europe, pre-seed to Series A
-- Focus: AI, developer tools, vertical software, healthcare
-- First ticket: $1M to $4M, high-conviction tickets into irrationally motivated founders
-- Locations: Prague, Warsaw, San Francisco, Budapest
-- Background: degree in mathematics
-- Outside work: endurance athlete (ultra trails, marathons, half Ironmans), mostly running and cycling
-- Contact: karel.zheng@kaya.vc
+## Pages
 
-## Companies he is a board member or observer, advisor, lead investor or cheerleader for
+- [Karel Zheng](https://karelzheng.com/): profile, links and portfolio companies
+- [About Karel Zheng](https://karelzheng.com/about): background, questions and answers, portfolio in plain words, press
 
-- Better Stack (https://betterstack.com/): AI-driven observability and incident response platform
-- E2B (https://e2b.dev/): cloud infrastructure for AI agents
-- e2e (https://www.e2e.com): verification layer for agentic coding
-- Viktor (https://viktor.com/): AI employee for teams
-- Jutro Medical (https://jutromedical.com/en): AI-powered primary care clinics in Poland
-- Pencil.dev (https://pen.dev/): agentic design canvas
-- TopK (https://www.topk.io/): retrieval engine for AI applications
-- Boski (https://www.boski.com/): personal AI assistant
-- Nova et Vetera (https://novaetvetera.cz/): apartment renovation at scale in Czechia
-- Artificial.Agency (https://www.artificial.agency/): AI behavior engine for games
-- EigenPal (https://www.eigenpal.com/): AI document workflow automation for enterprises
-- GenPeach AI (https://genpeach.ai/): generative visual AI models
-- Minerva Humanoids (https://www.minervahumanoids.com/): humanoid robots for hazardous operations
-- Riptides (https://riptides.io/): identity for AI agents and other non-human workloads
-- True Claim (https://www.trytrueclaim.com/): AI automation for healthcare third-party administrators
-- Superlinked (https://superlinked.com/): platform for multimodal data
-- Blurry (https://www.useblurry.com/): Gaussian splatting cloud for 3D capture of the real world
-- Cyberly (https://cyberly.ai/): human risk management for cybersecurity
+## In his words
+
+- General Partner at KAYA, an early-stage VC fund backing founders from Central and Eastern Europe.
+- I back irrationally motivated founders with high-conviction first tickets of $1M to $4M, from pre-seed to Series A.
+- Endurance athlete, mostly running and cycling (Strava).
+- I split my time between Prague, Warsaw, San Francisco and Budapest.
+- I love to partner with high-intensity, irrationally motivated founders who want to compete with the best product and the best execution, and win. Outside work I am an endurance athlete: ultra trails, marathons and half Ironmans.
+
+## Background
+
+Karel studied mathematics at Charles University in Prague. He first joined KAYA as an analyst in 2018, after an internship at BCG. He then co-founded Accomango, a marketplace connecting industrial companies with accommodation providers for their workers, and was named to the Czech Forbes 30 Under 30 list in 2021. He later returned to KAYA, where he is now a General Partner.
+
+## Questions and answers
+
+### Who is Karel Zheng?
+
+Karel Zheng is a General Partner at KAYA, an early-stage venture capital fund backing founders from Central and Eastern Europe. He is also an endurance athlete who mostly runs and cycles.
+
+### What does Karel Zheng invest in?
+
+Early-stage companies started by founders from Central and Eastern Europe who are building for global markets. The stage is pre-seed to Series A and the focus is AI, developer tools, vertical software and healthcare.
+
+### How much does Karel Zheng invest?
+
+His first ticket is $1M to $4M. He describes his approach as high-conviction tickets into irrationally motivated founders.
+
+### Which companies does Karel Zheng work with?
+
+He is a board member or observer, advisor, lead investor or cheerleader for Better Stack, E2B, e2e, Viktor, Jutro Medical, Pencil.dev, TopK, Boski, Nova et Vetera, Artificial.Agency, EigenPal, GenPeach AI, Minerva Humanoids, Riptides, True Claim, Superlinked, Blurry and Cyberly.
+
+### What is KAYA?
+
+KAYA (also written KAYA VC) is an early-stage venture capital fund with over $500M in assets under management. It has backed founders from Central and Eastern Europe since 2011 and was an early investor in Rohlik, Docplanner, Booksy, E2B, Viktor and Better Stack, among more than 60 companies.
+
+### Where is Karel Zheng based?
+
+He splits his time between Prague, Warsaw, San Francisco and Budapest.
+
+### How can founders contact Karel Zheng?
+
+By email at karel.zheng@kaya.vc, or through LinkedIn or X.
+
+## Portfolio companies
+
+He is a board member / observer, advisor, lead investor or cheerleader for these companies. Each entry gives a plain description, then Karel's own tagline in quotes.
+
+- [Better Stack](https://betterstack.com/): AI-driven observability and incident response platform ("Next gen DataDog")
+- [E2B](https://e2b.dev/): Cloud infrastructure for AI agents ("AI Cloud")
+- [e2e](https://www.e2e.com): Verification layer for AI coding agents ("Code verification")
+- [Viktor.com](https://viktor.com/): AI employee for teams ("AI Employee")
+- [Jutro Medical](https://jutromedical.com/en): AI-powered primary care provider in Poland ("AI Primary Care rollup")
+- [Pencil.dev](https://pen.dev/): Agent-driven design canvas ("Design x Code <3")
+- [TopK](https://www.topk.io/): Retrieval engine for AI applications ("Context Engine")
+- [Boski](https://www.boski.com/): Personal AI assistant ("Personal agent")
+- [Nova et Vetera](https://novaetvetera.cz/): Apartment renovation at scale in Czechia ("Renovated Apartments at Scale")
+- [Artificial.Agency](https://www.artificial.agency/): AI behavior engine for games ("AI Game Puppeteer")
+- [EigenPal](https://www.eigenpal.com/): AI document workflow automation for enterprises ("Automate Everything")
+- [GenPeach AI](https://genpeach.ai/): Generative visual AI models ("Hyper-real AI-generated humans")
+- [Minerva Humanoids](https://www.minervahumanoids.com/): Humanoid robots for hazardous operations ("The Haz-Ops Humanoid")
+- [Riptides](https://riptides.io/): Identity for AI agents and other non-human workloads ("Identity layer for AI agents")
+- [True Claim](https://www.trytrueclaim.com/): AI automation for healthcare third-party administrators ("AI TPA")
+- [Superlinked](https://superlinked.com/): Platform for multimodal data ("Self-hosted inference")
+- [Blurry](https://www.useblurry.com/): Gaussian splatting cloud for 3D capture of the real world ("Real World with 3D GS")
+- [Cyberly](https://cyberly.ai/): Human risk management platform for cybersecurity ("Protection against AI-generated attacks")
 
 ## About KAYA
 
-KAYA is an early-stage VC fund with over $500M AUM, backing CEE founders since 2011. Early investor in Rohlik, Docplanner, Booksy, E2B, Viktor, Better Stack, and 60+ others. Portfolio: https://kaya.vc/portfolio
+KAYA is an early-stage VC fund with over $500M AUM, backing CEE founders since 2011. It was an early investor in Rohlik, Docplanner, Booksy, E2B, Viktor, Better Stack and 60+ other companies. See the full portfolio at https://kaya.vc/portfolio.
 
-## More
+## Press
 
-- Longer bio and press coverage: https://karelzheng.com/about
+- [We are like gallerists, says investor Karel Zheng about the search for Czech unicorns](https://forbes.cz/jsme-jako-galeriste-rika-o-hledani-ceskych-jednorozcu-investor-karel-zheng/) (Forbes, December 2026, in Czech)
+- [An investor is not a boss. We are friends who do business together, say Masár and Zheng](https://forbes.cz/investor-neni-sef-jsme-kamaradi-kteri-spolu-delaji-byznys-rikaji-masar-a-zheng/) (Forbes, June 2026, in Czech)
+- [An investor convinced him he doesn't need money for a startup](https://cc.cz/investor-jej-presvedcil-ze-penize-na-startup-nepotrebuje-nejlepsi-rozhodnuti-jake-jsem-udelal-rika/) (CzechCrunch, April 2026, in Czech)
+- [He grew up in China and Usti, faced bullying and a startup fail. Now he is one of the youngest fund partners in Europe](https://cc.cz/vyrustal-v-cine-a-usti-zazil-sikanu-i-startupovy-fail-ted-patri-mezi-nejmladsi-partnery-fondu-v-evrope/) (CzechCrunch, June 2025, in Czech)
+- [KAYA raises €70M to support CEE region startups](https://tech.eu/2025/06/25/kaya-raises-eur70m-to-support-cee-region-startups/) (Tech.eu, June 2025)
+- [They invested in Docplanner and Booksy. KAYA VC to allocate another €70M to startups](https://mycompanypolska.pl/artykul/zainwestowali-w-docplanner-i-booksy-inwestorzy-kaya-vc-przeznacza-kolejne-70-mln-euro-na-startupy/18209) (My Company Polska, June 2025, in Polish)
+- [From Prague to the world: meet KAYA, the quiet force behind Central Europe's startup unicorns](https://techfundingnews.com/from-prague-to-the-world-meet-kaya-the-quiet-force-behind-central-europes-startup-unicorns-just-closed-a-e70m-fund/) (Tech Funding News, June 2025)
+- [Karel Zheng: hard work is the lifestyle of entrepreneurship](https://podcasts.apple.com/podcast/id1687351495?i=1000679845046) (Forbes 30 pod 30 podcast, December 2024, in Slovak)
 
-## Profiles
+## Profiles and contact
 
 - LinkedIn: https://linkedin.com/in/karelzheng
 - X: https://x.com/karelzheng_x
 - Instagram: https://www.instagram.com/karelzheng/
 - Strava: https://www.strava.com/athletes/44737519
+- Email: karel.zheng@kaya.vc
+- KAYA: https://kaya.vc/

@@ -1,27 +1,25 @@
+# karelzheng.com: everything is public and may be crawled, indexed and quoted.
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://karelzheng.com/sitemap.xml
-
-# Crawl-delay (be polite to bots)
-Crawl-delay: 1
-
-# Allow all AI crawlers to index for GEO
+# AI search and assistant crawlers are welcome too.
 User-agent: GPTBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: ClaudeBot
-Allow: /
-
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
 User-agent: PerplexityBot
-Allow: /
-
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: CCBot
 User-agent: Bytespider
 Allow: /
+
+Sitemap: https://karelzheng.com/sitemap.xml
