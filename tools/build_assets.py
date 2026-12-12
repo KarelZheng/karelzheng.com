@@ -60,7 +60,7 @@ def build_font():
         font = TTFont(FONT_SRC)
         opts = subset.Options()
         opts.layout_features = ["kern", "liga", "calt", "ccmp", "locl", "mark", "mkmk"]
-        opts.name_IDs = [1, 2, 3, 4, 6]
+        opts.name_IDs = [0, 1, 2, 3, 4, 6, 13, 14]  # keep the copyright and licence notices in the files (SIL OFL)
         opts.notdef_outline = True
         opts.hinting = False
         sub = subset.Subsetter(opts)
@@ -74,6 +74,7 @@ def build_font():
         font.flavor = "woff2"
         font.save(path)
         print(f"font   {os.path.getsize(path) / 1000:.1f} KB  {len(font.getGlyphOrder())} glyphs  -> fonts/schibsted-grotesk-{name}.woff2")
+    shutil.copyfile(os.path.join(SRC, "OFL.txt"), out("fonts", "OFL.txt"))  # the licence travels with the fonts
     print("unicode-range latin:     " + RANGES["latin"])
     print("unicode-range latin-ext: " + RANGES["latin-ext"])
 
